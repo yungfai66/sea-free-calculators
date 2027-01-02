@@ -67,22 +67,9 @@ Every site is free to use with no sign-up, and each page names the official sour
 
 ## Seasonal guides
 
-### Before 31 December 2026
+### What changes in January 2027
 
-- [CPF top-up before 31 December: tax relief checklist](https://retiremath-sg.pages.dev/cpf-top-up-before-31-december) (RetireMath SG)
-- [SRS contribution before 31 December: tax saved and the age 64 rule](https://retiremath-sg.pages.dev/srs-contribution-before-31-december) (RetireMath SG)
-- [Donating by 31 December 2026 for the 250% tax deduction](https://taxsums-sg.pages.dev/donate-by-31-december-tax-deduction-singapore) (TaxSums SG)
-- [Tax reliefs to use by 31 December 2026 (YA 2026)](https://gajikira-my.pages.dev/tax-relief-before-31-december-2026) (GajiKira MY)
-- [Pelepasan cukai yang perlu dibelanjakan sebelum 31 Disember 2026 (TT 2026)](https://gajikira-my.pages.dev/pelepasan-cukai-sebelum-31-disember-2026) (GajiKira MY)
-- [How to clear your annual leave before the year ends](https://leaveplan-sg.pages.dev/clear-leave-before-year-end) (LeavePlan SG)
-- [Causeway jam over Christmas and New Year 2026: day by day](https://crossjb.pages.dev/causeway-jam-christmas-new-year-2026) (CrossJB)
-- [Bonus paid in December 2026 or January 2027: what changes for CPF](https://employercalc-sg.pages.dev/bonus-december-or-january-cpf-2027) (EmployerCalc SG)
-- [Dog or cat scared of fireworks? New Year's Eve 2026 in Singapore](https://petsums-sg.pages.dev/pets-and-fireworks-new-year-singapore) (PetSums SG)
-- [Pag-IBIG housing loan rates (latest announced)](https://bahaycalc-ph.pages.dev/pag-ibig-housing-loan-rates-2026) (BahayCalc PH)
-
-### Changes from January 2027
-
-- [Household bills in January 2027: what changes and what to do before 31 December](https://billcheck-sg.pages.dev/household-bills-january-2027) (BillCheck SG)
+- [Household bills in January 2027: what changes](https://billcheck-sg.pages.dev/household-bills-january-2027) (BillCheck SG)
 - [U-Save rebate January 2027](https://billcheck-sg.pages.dev/u-save-rebate-january-2027) (BillCheck SG)
 - [What changes for Singapore drivers in January 2027](https://drivemath-sg.pages.dev/car-changes-january-2027) (DriveMath SG)
 - [What changes at the Causeway in January 2027: dates for drivers and travellers](https://crossjb.pages.dev/causeway-changes-january-2027) (CrossJB)
@@ -128,7 +115,6 @@ Every site is free to use with no sign-up, and each page names the official sour
 - [P1 registration 2027 dates: when they will be announced](https://parentsums-sg.pages.dev/guides/p1-registration-2027-dates/) (ParentSums SG)
 - [CPF contribution rates 2027](https://retiremath-sg.pages.dev/cpf-contribution-rates-2027) (RetireMath SG)
 - [The 800 kWh protection ends: what changes in January 2027](https://bilkira-my.pages.dev/tnb-800-kwh-protection-ends-2027) (BilKira MY)
-- [Petrol and diesel prices in Malaysia, December 2026](https://keretakira-my.pages.dev/petrol-price-malaysia-december-2026) (KeretaKira MY)
 - [The 0.01% transfer and mortgage fee cut (to 30 June 2027)](https://baansums-th.pages.dev/transfer-fee-reduction-2027) (BaanSums TH)
 - [Budget 2027: what changes for home buyers](https://rumahkira-my.pages.dev/budget-2027-property-malaysia) (RumahKira MY)
 
